@@ -1,7 +1,7 @@
 # Bài làm DevOps – ShopLite
 
-Họ tên: (Điền họ tên sinh viên)
-Mã sinh viên: (Điền mã sinh viên)
+Họ tên: Dương Gia Huy
+Mã sinh viên: N24DTCN038
 Lớp: HCM-KS24-CNTT1
 Repository: https://github.com/HuyGia-Dev/HCM-KS24-CNTT1_DevOps_DanhGiaNangLuc
 
